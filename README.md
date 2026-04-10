@@ -20,6 +20,7 @@ pip install -r requirements.txt
 ## Base de datos
 
 ```bash
+docker compose up -d
 alembic upgrade head
 ```
 
