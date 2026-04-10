@@ -1,4 +1,4 @@
-# Mi Proyecto 
+# Proyecto ASI
 Clasificacion de datos de audio de animales por
 medio de algoritmos de aprendizaje automatico
 ## Requisitos
@@ -30,7 +30,3 @@ python -m app.Seeders.InitiateSeeders
 python -m app.ML.preprocess
 python -m app.ML.configure_experiment
 ```
-
-## Licencia
-
-MIT
